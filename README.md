@@ -37,7 +37,7 @@ I'm 21 running [@PoliNetworkOrg](https://github.com/PoliNetworkOrg), the student
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/fastweb-ai-hack">Tesseract</a></strong><br/>
       <sub>FastwebAI 2026 · 2nd place</sub><br/>
-      Turns store emails and voice notes into stock decisions, with a human deciding.
+      Reads store emails and voice notes in any language and turns them into stock decisions.
     </td>
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/ai-service-desk-agent">TicketBuddy</a></strong><br/>
