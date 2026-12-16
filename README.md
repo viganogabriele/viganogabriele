@@ -28,21 +28,54 @@ I'm 21 running [@PoliNetworkOrg](https://github.com/PoliNetworkOrg), the student
 
 </div>
 
-### <a href="https://omarchy.org">Omarchy</a> things 
+### Hackathons
+
+<div align="center">
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <strong><a href="https://github.com/viganogabriele/.dotfiles">.dotfiles</a></strong><br/>
-      My personal Omarchy configuration (Arch Linux + Hyprland).
+    <td width="33%" align="center" valign="top">
+      <strong><a href="https://github.com/viganogabriele/fastweb-ai-hack">Tesseract</a></strong><br/>
+      <sub>FastwebAI 2026 · 2nd place</sub><br/>
+      Reads store emails and voice notes in any language and turns them into stock decisions.
     </td>
-    <td width="33%" valign="top">
-      <strong><a href="https://github.com/viganogabriele/agent-usage-plus">agent-usage-plus</a></strong><br/>
-      Omarchy bar widget for AI coding usage, limits, balances, pace, costs and history.
+    <td width="33%" align="center" valign="top">
+      <strong><a href="https://github.com/viganogabriele/ai-service-desk-agent">TicketBuddy</a></strong><br/>
+      <sub>Swiss AI Weeks 2026</sub><br/>
+      AI triage for Jira service desks: the LLM reads, code decides, a person approves.
     </td>
-    <td width="33%" valign="top">
-      <strong><a href="https://github.com/viganogabriele/fast-note-todo">fast-note-todo</a></strong><br/>
-      Omarchy scratch note + to-do bar widget.
+    <td width="33%" align="center" valign="top">
+      <strong><a href="https://github.com/viganogabriele/gdg2026">StudyQuest</a></strong><br/>
+      <sub>GDG AI Hack 2026</sub><br/>
+      AI study planner with spaced repetition and gamification, built in 24h.
     </td>
   </tr>
 </table>
+
+</div>
+
+### <a href="https://github.com/PoliNetworkOrg">PoliNetwork</a>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <strong><a href="https://github.com/PoliNetworkOrg/web">web</a></strong><br/>
+      <sub><a href="https://polinetwork.org">polinetwork.org</a></sub><br/>
+      The new website. Project manager and UI/UX lead.
+    </td>
+    <td width="33%" align="center" valign="top">
+      <strong><a href="https://github.com/PoliNetworkOrg/admin">admin</a></strong><br/>
+      <sub><a href="https://admin.polinetwork.org">admin.polinetwork.org</a></sub><br/>
+      Groups, roles and people. Product owner.
+    </td>
+    <td width="33%" align="center" valign="top">
+      <strong><a href="https://github.com/PoliNetworkOrg/aule">aule</a></strong><br/>
+      <sub><a href="https://aule.polinetwork.org">aule.polinetwork.org</a></sub><br/>
+      Find a free classroom. Redesign and search.
+    </td>
+  </tr>
+</table>
+
+</div>
