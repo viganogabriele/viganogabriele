@@ -37,17 +37,17 @@ I'm 21 running [@PoliNetworkOrg](https://github.com/PoliNetworkOrg), the student
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/fastweb-ai-hack">Tesseract</a></strong><br/>
       <sub>FastwebAI 2026 · 2nd place</sub><br/>
-      Store emails turned into stock decisions. I pitched.
+      Turns store emails and voice notes into stock decisions, with a human deciding.
     </td>
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/ai-service-desk-agent">TicketBuddy</a></strong><br/>
       <sub>Swiss AI Weeks 2026</sub><br/>
-      AI triage for Jira tickets. I did the dashboard.
+      AI triage for Jira service desks: the LLM reads, code decides, a person approves.
     </td>
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/gdg2026">StudyQuest</a></strong><br/>
       <sub>GDG AI Hack 2026</sub><br/>
-      Gamified study planner. I led the team.
+      AI study planner with spaced repetition and gamification, built in 24h.
     </td>
   </tr>
 </table>
