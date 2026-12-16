@@ -30,44 +30,52 @@ I'm 21 running [@PoliNetworkOrg](https://github.com/PoliNetworkOrg), the student
 
 ### Hackathons
 
+<div align="center">
+
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/fastweb-ai-hack">Tesseract</a></strong><br/>
-      <sub>FastwebAI Hackathon 2026 · 2nd place</sub><br/>
-      Store staff know why a garment didn't sell, and it almost never ends up in a report. Tesseract reads their closing emails and voice notes, in any language, and turns them into facts with the original sentence as proof. Team of 5, I gave both pitches.
+      <sub>FastwebAI 2026 · 2nd place</sub><br/>
+      Store emails turned into stock decisions. I pitched.
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/ai-service-desk-agent">TicketBuddy</a></strong><br/>
-      <sub>Swiss AI Weeks · Hack Zurich 2026</sub><br/>
-      AI triage for Jira service desks. The LLM only reads and writes, plain code handles lookups and priorities, and a person approves before anything goes back to Jira. Team of 4, I did the dashboard.
+      <sub>Swiss AI Weeks 2026</sub><br/>
+      AI triage for Jira tickets. I did the dashboard.
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/viganogabriele/gdg2026">StudyQuest</a></strong><br/>
-      <sub>GDG AI Hack 2026 · Milan · 24h</sub><br/>
-      Gamified study planner, spaced repetition plus Gemini drafting the plans. I led a team of 4. We didn't place (we'd misread the track), which is how you learn to read the brief first.
+      <sub>GDG AI Hack 2026</sub><br/>
+      Gamified study planner. I led the team.
     </td>
   </tr>
 </table>
 
-### What I work on at <a href="https://github.com/PoliNetworkOrg">PoliNetwork</a>
+</div>
+
+### <a href="https://github.com/PoliNetworkOrg">PoliNetwork</a>
+
+<div align="center">
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/PoliNetworkOrg/web">web</a></strong><br/>
       <sub><a href="https://polinetwork.org">polinetwork.org</a></sub><br/>
-      The new PoliNetwork website, live since December 2026. I'm the project manager and UI/UX lead, so I scoped it, organised the content and kept 8 developers and 10 designers moving.
+      The new website. Project manager and UI/UX lead.
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/PoliNetworkOrg/admin">admin</a></strong><br/>
       <sub><a href="https://admin.polinetwork.org">admin.polinetwork.org</a></sub><br/>
-      Where the association's groups, roles and people live, 180+ volunteers and members so far. I'm the product owner. It also has an MCP server, so an agent can work in it with your permissions.
+      Groups, roles and people. Product owner.
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/PoliNetworkOrg/aule">aule</a></strong><br/>
       <sub><a href="https://aule.polinetwork.org">aule.polinetwork.org</a></sub><br/>
-      Find a free classroom at Politecnico di Milano. It started as PoliAule by <a href="https://github.com/SummaCristian">Cristian Summa</a>. I brought it into PoliNetwork, redesigned it and fixed rooms showing as free when the building was closed.
+      Find a free classroom. Redesign and search.
     </td>
   </tr>
 </table>
+
+</div>
