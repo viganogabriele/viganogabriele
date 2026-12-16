@@ -62,17 +62,14 @@ I'm 21 running [@PoliNetworkOrg](https://github.com/PoliNetworkOrg), the student
   <tr>
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/PoliNetworkOrg/web">web</a></strong><br/>
-      <sub><a href="https://polinetwork.org">polinetwork.org</a></sub><br/>
       The new website. Project manager and UI/UX lead.
     </td>
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/PoliNetworkOrg/admin">admin</a></strong><br/>
-      <sub><a href="https://admin.polinetwork.org">admin.polinetwork.org</a></sub><br/>
       Groups, roles and people. Product owner.
     </td>
     <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/PoliNetworkOrg/aule">aule</a></strong><br/>
-      <sub><a href="https://aule.polinetwork.org">aule.polinetwork.org</a></sub><br/>
       Find a free classroom. Redesign and search.
     </td>
   </tr>
