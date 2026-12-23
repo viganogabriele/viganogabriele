@@ -1,0 +1,42 @@
+name: Homelab
+
+on:
+  schedule:
+    - cron: "23 * * * *" # Every hour, away from the top of it, when GitHub's queues are full.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["homelab/**", "!homelab/out/**", ".github/workflows/homelab.yml"]
+  pull_request: # Draws without publishing, to check that it still works.
+    paths: ["homelab/**", "!homelab/out/**", ".github/workflows/homelab.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: homelab-${{ github.ref }}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # On schedule it asks the API first, and stops there when nothing was pushed or merged since the last write.
+      - name: Count and draw
+        id: draw
+        run: node homelab/main.ts ${{ github.event_name == 'schedule' && '--if-changed' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish
+        if: github.event_name != 'pull_request' && steps.draw.outputs.drawn == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md homelab/out
+          git commit --quiet --message "chore: write to disk"
+          git pull --quiet --rebase origin main
+          git push --quiet

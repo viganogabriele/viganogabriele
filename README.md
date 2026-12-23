@@ -1,78 +1,43 @@
-<div align="center">
+<!-- Written by homelab/main.ts. Edit homelab/src/readme.ts instead, changes made here are lost. -->
 
-<img src="banner.svg" alt="Gabriele" width="600" />
+<p><a href="https://github.com/viganogabriele?tab=repositories"><picture>
+  <source media="(max-width: 640px)" srcset="./homelab/out/disk-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/disk-dark.svg">
+  <img src="./homelab/out/disk-light.svg" width="100%" alt="/dev/viganò, a disk with a year of my work: 1,591 public commits, one track per project, one mark per day. Oldest first: vigab.cc (107), learning-html (73), vpn-bot (8), vigab-links (25), learning-js (49), learning-web (9), PoliNetwork (103), viganogabriele.com (243), StudyQuest (22), Quadra (305), poliplanner (10), agent-usage-plus (132), fast-note-todo (9), battery-dash (23), FindHackEU (264), fhci-project (9), TicketBuddy (21), brain-app (141), Tesseract (33), homelab (5). Worked on in the last 7 days: vigab.cc, PoliNetwork, Quadra, agent-usage-plus, brain-app, homelab. Languages: TypeScript 48%, CSS 16%, JavaScript 15%, HTML 8%, QML 4%, Other 10%.">
+</picture></a></p>
 
-Computer Engineering student @ Politecnico di Milano
+<br>
 
-<a href="https://www.linkedin.com/in/viganogabriele"><img height="32" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:info@viganogabriele.com"><img height="32" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.viganogabriele.com/"><img height="32" src="https://img.shields.io/badge/Website-78a9ff?style=for-the-badge&logo=safari&logoColor=white" /></a>
+I'm Gabriele, I study Computer Engineering at Politecnico di Milano and I come at software from the product side. I write the specs, coding agents open most of the pull requests, and I click through what comes out until it holds up. I help run [PoliNetwork](https://github.com/PoliNetworkOrg), a network of 500+ group chats for Politecnico students, and I keep a [homelab](https://homelab.vigab.cc) alive for six people who would notice within the hour if it stopped.
 
-</div>
+Three hackathons so far: [Tesseract](https://github.com/viganogabriele/fastweb-ai-hack) (FastwebAI 2026, 2nd place), [TicketBuddy](https://github.com/viganogabriele/ai-service-desk-agent) (Swiss AI Weeks 2026) and [StudyQuest](https://github.com/viganogabriele/gdg2026) (GDG AI Hack 2026, built in 24 hours).
 
----
+[Website](https://www.viganogabriele.com/) · [LinkedIn](https://www.linkedin.com/in/viganogabriele) · [Email](mailto:info@viganogabriele.com)
 
-### About me
+<br>
 
-I'm 21 running [@PoliNetworkOrg](https://github.com/PoliNetworkOrg), the student community/tools org for Polimi students. Outside of that I'm usually tweaking my [Omarchy](https://omarchy.org) (Arch + Hyprland) setup or running my homelab.
+<p><a href="https://github.com/PoliNetworkOrg"><picture>
+  <source media="(max-width: 640px)" srcset="./homelab/out/rack-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/rack-dark.svg">
+  <img src="./homelab/out/rack-light.svg" width="100%" alt="My name is on 7% of PoliNetwork’s code: 38,266 of 530,982 lines in its active public repositories. aule 60%, polinet.cc 24%, web 18%, admin 13%, auth 7%, backend 3%, telegram &lt;1%.">
+</picture></a></p>
 
-### Stack
+<br>
 
-<div align="center">
+<p><a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture>
+  <source media="(max-width: 640px)" srcset="./homelab/out/power-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/power-dark.svg">
+  <img src="./homelab/out/power-light.svg" width="100%" alt="31% of my commits run on cheap power: 525 of 1,680 happen between 23 and 7 or on a Sunday, Milan time.">
+</picture></a></p>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" />
+<br>
 
-</div>
+<p><a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture>
+  <source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg">
+  <img src="./homelab/out/latency-light.svg" width="100%" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 448 opened.">
+</picture></a></p>
 
-### Hackathons
+<br>
 
-<div align="center">
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/viganogabriele/fastweb-ai-hack">Tesseract</a></strong><br/>
-      <sub>FastwebAI 2026 · 2nd place</sub><br/>
-      Reads store emails and voice notes in any language and turns them into stock decisions.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/viganogabriele/ai-service-desk-agent">TicketBuddy</a></strong><br/>
-      <sub>Swiss AI Weeks 2026</sub><br/>
-      AI triage for Jira service desks: the LLM reads, code decides, a person approves.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/viganogabriele/gdg2026">StudyQuest</a></strong><br/>
-      <sub>GDG AI Hack 2026</sub><br/>
-      AI study planner with spaced repetition and gamification, built in 24h.
-    </td>
-  </tr>
-</table>
-
-</div>
-
-### <a href="https://github.com/PoliNetworkOrg">PoliNetwork</a>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/PoliNetworkOrg/web">web</a></strong><br/>
-      The new website. Project manager and UI/UX lead.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/PoliNetworkOrg/admin">admin</a></strong><br/>
-      Groups, roles and people. Product owner.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/PoliNetworkOrg/aule">aule</a></strong><br/>
-      Find a free classroom. Redesign and search.
-    </td>
-  </tr>
-</table>
-
-</div>
+<sub>Drawn from public git history. It checks for news every hour and redraws itself when there is some. Last write: 23 December 2026 at 09:54, Milan. <a href="./homelab#readme">How it works</a></sub>
