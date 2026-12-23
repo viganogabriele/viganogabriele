@@ -2,7 +2,7 @@ name: Homelab
 
 on:
   schedule:
-    - cron: "23 * * * *" # Every hour, away from the top of it, when GitHub's queues are full.
+    - cron: "37 * * * *" # Every hour, away from the top of it, when GitHub's queues are full.
   workflow_dispatch:
   push:
     branches: [main]
