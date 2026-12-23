@@ -31,21 +31,21 @@ I study Computer Engineering at Politecnico di Milano and I come at software fro
 
 ${section(...PORTS.map(({ file, label, href }) => picture(`port-${file}`, label, href, true)))}
 
-<br>
+<br><br>
 
 ${section(picture("drives", escape(`${DRIVES_HEADING}. ${DRIVES_SENTENCE}`), `https://github.com/${LOGIN}?tab=repositories`),
     ...drivesOf(data).map((drive) => picture(`drive-${drive.repo}`, describeDrive(drive), `https://github.com/${LOGIN}/${drive.repo}`, true)))}
 
-<br>
+<br><br>
 
 ${section(picture("rack", escape(`${rackHeading(data)}. ${rackSentence(data)}`), `https://github.com/${ORG}`),
     ...unitsOf(data).map((unit, index) => picture(`unit-${index + 1}`, describeUnit(unit), `https://github.com/${ORG}/${unit.name}`)))}
 
-<br>
+<br><br>
 
 ${section(picture("power", describePower(data), HOW))}
 
-<br>
+<br><br>
 
 ${section(picture("latency", describeLatency(data), `https://github.com/pulls?q=is%3Apr+author%3A${LOGIN}+is%3Amerged+is%3Apublic`))}
 `
