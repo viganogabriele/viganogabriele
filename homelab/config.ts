@@ -23,16 +23,12 @@ export const NAMES: Record<string, string> = {
   "battery-dashboard": "battery-dash",
 }
 
-/** The drives on the page, in this order. The tag replaces the number of commits. */
-export const DRIVES: { repo: string; about: string; tag?: string }[] = [
-  { repo: "personal-finance-manager", about: "Personal finance for iPhone and the web, with no subscription." },
+/** The drives on the page, in this order. */
+export const DRIVES: { repo: string; about: string }[] = [
   { repo: "brain-app", about: "My second brain in a browser, on top of Markdown files." },
+  { repo: "personal-finance-manager", about: "Personal finance for iPhone and the web, with no subscription." },
   { repo: "vigab.cc", about: "URL shortener and link-in-bio in one, self-hosted." },
-  { repo: "agent-usage-plus", about: "Omarchy widget for what coding agents use and cost." },
   { repo: "FindHackEU", about: "Hackathons across Europe, gathered in one place." },
-  { repo: "fastweb-ai-hack", about: "Turns store emails and voice notes into stock decisions.", tag: "FastwebAI 2026, 2nd place" },
-  { repo: "ai-service-desk-agent", about: "Jira triage where the model reads, code decides and a person approves.", tag: "Swiss AI Weeks 2026" },
-  { repo: "gdg2026", about: "Study planner with spaced repetition, built in 24 hours.", tag: "GDG AI Hack 2026" },
 ]
 
 /** The ports of the patch panel. */

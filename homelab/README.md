@@ -19,7 +19,7 @@ If a run fails, the last good drawings stay where they are.
 - **Commits** are the ones with my name as author on the default branch of my repositories and PoliNetwork's, without merges, each counted once. Many were typed by coding agents working for me, so read them as work done and not as lines I wrote by hand.
 - **The disk** covers the last 53 weeks. A ring gets thick at a project's first commit in that time and thin again after its last. The brighter the mark, the more commits that day. Only the busiest projects have a ring, the number in the middle counts all of them.
 - **The drives** are chosen by hand, with their descriptions, in `config.ts`. Lights and numbers come from the count.
-- **The rack** comes from `git blame` on the source files of every active public PoliNetwork repository. Blank lines, lockfiles, generated files, data, migrations and prose are left out.
+- **The rack** comes from `git blame` on the source files of every active public PoliNetwork repository. Blank lines, lockfiles, generated files, data, migrations and prose are left out. The percentage in the heading is over all of them, while the units are only the repositories where about a thousand lines or more are mine.
 - **Cheap power** is band F3 of Italian electricity bills: 23 to 7 every day, and all of Sunday. Public holidays are F3 on a real bill and are ignored here.
 - **Latency** goes from opening to merging, over all my public pull requests that were merged.
 

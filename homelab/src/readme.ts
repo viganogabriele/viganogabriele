@@ -39,7 +39,7 @@ ${section(picture("drives", escape(`${DRIVES_HEADING}. ${DRIVES_SENTENCE}`), `ht
 <br>
 
 ${section(picture("rack", escape(`${rackHeading(data)}. ${rackSentence(data)}`), `https://github.com/${ORG}`),
-    ...unitsOf(data).map((unit, index) => picture(`unit-${index + 1}`, describeUnit(unit), unit.rest ? `https://github.com/orgs/${ORG}/repositories` : `https://github.com/${ORG}/${unit.name}`)))}
+    ...unitsOf(data).map((unit, index) => picture(`unit-${index + 1}`, describeUnit(unit), `https://github.com/${ORG}/${unit.name}`)))}
 
 <br>
 
