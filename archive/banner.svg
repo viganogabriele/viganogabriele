@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 708 160" width="708" height="160">
+  <defs>
+    <style>
+      .ascii {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 12px;
+        white-space: pre;
+        fill: url(#color-sweep);
+      }
+    </style>
+    <linearGradient id="color-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78a9ff" />
+      <stop offset="0%" stop-color="#78a9ff">
+        <animate attributeName="offset" values="0; 1.05; 1.05" keyTimes="0; 0.7; 1" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="0%" stop-color="white">
+        <animate attributeName="offset" values="0.05; 1.1; 1.1" keyTimes="0; 0.7; 1" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="white" />
+    </linearGradient>
+  </defs>
+  <text x="10" y="20" class="ascii" xml:space="preserve">
+<tspan x="10" dy="0">   ▄██████▄     ▄████████ ▀█████████▄     ▄████████  ▄█     ▄████████  ▄█          ▄████████ </tspan>
+<tspan x="10" dy="1.2em">  ███    ███   ███    ███   ███    ███   ███    ███ ███    ███    ███ ███         ███    ███ </tspan>
+<tspan x="10" dy="1.2em">  ███    █▀    ███    ███   ███    ███   ███    ███ ███▌   ███    █▀  ███         ███    █▀  </tspan>
+<tspan x="10" dy="1.2em"> ▄███          ███    ███  ▄███▄▄▄██▀   ▄███▄▄▄▄██▀ ███▌  ▄███▄▄▄     ███        ▄███▄▄▄     </tspan>
+<tspan x="10" dy="1.2em">▀▀███ ████▄  ▀███████████ ▀▀███▀▀▀██▄  ▀▀███▀▀▀▀▀   ███▌ ▀▀███▀▀▀     ███       ▀▀███▀▀▀     </tspan>
+<tspan x="10" dy="1.2em">  ███    ███   ███    ███   ███    ██▄ ▀███████████ ███    ███    █▄  ███         ███    █▄  </tspan>
+<tspan x="10" dy="1.2em">  ███    ███   ███    ███   ███    ███   ███    ███ ███    ███    ███ ███▌    ▄   ███    ███ </tspan>
+<tspan x="10" dy="1.2em">  ████████▀    ███    █▀  ▄█████████▀    ███    ███ █▀     ██████████ █████▄▄██   ██████████ </tspan>
+<tspan x="10" dy="1.2em">                                         ███    ███                   ▀                      </tspan>
+  </text>
+</svg>

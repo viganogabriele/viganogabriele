@@ -1,7 +1,7 @@
 <!-- Written by homelab/main.ts. Edit homelab/src/readme.ts instead, changes made here are lost. -->
 
 <p>
-<a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/disk-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/disk-dark.svg"><img src="./homelab/out/disk-light.svg" width="100%" align="top" alt="Gabriele Viganò. A disk with my last year of work, a ring per project and a mark per day with commits. Oldest first: vigab.cc (107), learning-html (73), vigab-links (25), learning-js (49), PoliNetwork (103), viganogabriele.com (243), StudyQuest (22), Quadra (305), agent-usage-plus (132), battery-dash (23), FindHackEU (264), TicketBuddy (21), brain-app (141), Tesseract (33). Worked on in the last 7 days: vigab.cc, PoliNetwork, Quadra, agent-usage-plus, brain-app."></picture></a>
+<a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/disk-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/disk-dark.svg"><img src="./homelab/out/disk-light.svg" width="100%" align="top" alt="Gabriele Viganò. A disk with my last year of work, a ring per project and a mark per day with commits. Oldest first: vigab.cc (107), learning-html (73), vigab-links (25), learning-js (49), PoliNetwork (121), viganogabriele.com (243), StudyQuest (22), Quadra (305), agent-usage-plus (132), battery-dash (23), FindHackEU (264), TicketBuddy (21), brain-app (141), Tesseract (33). Worked on in the last 7 days: vigab.cc, PoliNetwork, Quadra, agent-usage-plus, brain-app."></picture></a>
 </p>
 
 I study Computer Engineering at Politecnico di Milano and I come at software from the product side. I write the specs, coding agents open most of the pull requests, and I click through the result until it holds up. I run [PoliNetwork](https://github.com/PoliNetworkOrg), 500+ group chats for Politecnico students, and a [homelab](https://homelab.vigab.cc) that six people would miss within the hour.
@@ -38,11 +38,11 @@ I study Computer Engineering at Politecnico di Milano and I come at software fro
 <br>
 
 <p>
-<a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/power-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/power-dark.svg"><img src="./homelab/out/power-light.svg" width="100%" align="top" alt="31% of my commits run on cheap power: 525 of 1,680 happen between 23 and 7 or on a Sunday, Milan time."></picture></a>
+<a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/power-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/power-dark.svg"><img src="./homelab/out/power-light.svg" width="100%" align="top" alt="31% of my commits run on cheap power: 530 of 1,698 happen between 23 and 7 or on a Sunday, Milan time."></picture></a>
 </p>
 
 <br>
 
 <p>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg"><img src="./homelab/out/latency-light.svg" width="100%" align="top" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 449 opened."></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg"><img src="./homelab/out/latency-light.svg" width="100%" align="top" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 452 opened."></picture></a>
 </p>

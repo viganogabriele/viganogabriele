@@ -24,10 +24,13 @@ function tracksOf(data: Data, limit: number): Track[] {
     return days.size === 0 ? [] : [{ name, first: commits[0], count: sum([...days.values()]), days }]
   }).sort((a, b) => b.count - a.count).slice(0, limit).sort((a, b) => a.first.localeCompare(b.first))
 }
-/** The number next to a ring, for whoever else wants to show the same one. */
-export const commitsOnDisk = (data: Data, name: string) => tracksOf(data, Infinity).find((track) => track.name === name)?.count ?? 0
-
 const isRecent = (track: Track) => Math.min(...track.days.keys()) < RECENT_DAYS
+
+/** What a ring says about a project, for whoever else wants to say the same. */
+export function onDisk(data: Data, name: string): { count: number; recent: boolean } {
+  const track = tracksOf(data, Infinity).find((track) => track.name === name)
+  return track ? { count: track.count, recent: isRecent(track) } : { count: 0, recent: false }
+}
 
 const sentence = (tracks: Track[], total: number) =>
   `This disk is my last year of work. ${tracks.length < total ? `My ${tracks.length} busiest projects get a ring each` : "Each ring is a project"}, and each mark on it is a day I committed. `

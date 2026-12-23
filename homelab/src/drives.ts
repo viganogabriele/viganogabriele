@@ -1,17 +1,16 @@
 import { DRIVES, NAMES, RECENT_DAYS } from "../config.ts"
 import type { Data } from "./collect.ts"
-import { commitsOnDisk } from "./disk.ts"
+import { onDisk } from "./disk.ts"
 import { document, escape, n, paragraph, rect, text, thousands, type Theme } from "./svg.ts"
 
 type Drive = { repo: string; name: string; about: string; count: string; busy: boolean }
 
 export function drivesOf(data: Data): Drive[] {
   return DRIVES.flatMap(({ repo, about }) => {
-    const project = data.own.find(({ name }) => name === repo)
     // Renamed, deleted or made private: the drive comes out by itself.
-    if (!project) return []
-    const busy = Date.parse(data.at) - Date.parse(project.commits.at(-1)!) < RECENT_DAYS * 86_400_000
-    return [{ repo, name: NAMES[repo] ?? repo, about, count: `${thousands(commitsOnDisk(data, NAMES[repo] ?? repo))} commits`, busy }]
+    if (!data.own.some(({ name }) => name === repo)) return []
+    const name = NAMES[repo] ?? repo, { count, recent } = onDisk(data, name)
+    return [{ repo, name, about, count: `${thousands(count)} commit${count === 1 ? "" : "s"}`, busy: recent }]
   })
 }
 

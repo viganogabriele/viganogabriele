@@ -100,7 +100,7 @@ export async function survey(): Promise<Survey> {
 type Commit = { sha: string; date: string }
 
 async function commitsIn(folder: string): Promise<Commit[]> {
-  const log = await git(folder, "log", "--no-merges", "--format=%H%x09%aI%x09%an").catch(() => "") // Empty repository.
+  const log = await git(folder, "log", "--no-merges", "--format=%H%x09%aI%x09%an")
   return log.split("\n").filter(Boolean).flatMap((entry) => {
     const [sha, date, author] = entry.split("\t")
     return AUTHOR.test(author.normalize("NFC")) ? [{ sha, date }] : []
@@ -141,29 +141,31 @@ export async function collect({ own, org, pulls }: Survey): Promise<Data> {
   const seen = new Set<string>()
   try {
     const jobs = [
-      ...own.map((repo) => ({ repo, mine: true })),
-      ...org.filter((repo) => !repo.isArchived && repo.languages.totalSize > 0).map((repo) => ({ repo, mine: false })),
+      ...own.map((repo) => ({ repo, mine: true, code: false })),
+      ...org.map((repo) => ({ repo, mine: false, code: !repo.isArchived && repo.languages.totalSize > 0 })),
     ]
-    await inParallel(jobs, 4, async ({ repo, mine }) => {
+    const counted = await inParallel(jobs, 4, async ({ repo, mine, code }) => {
       const clone = join(folder, `${mine ? "own" : "org"}-${repo.name}`)
-      await run("git", ["clone", "--quiet", "--single-branch", repo.url, clone])
-      const commits = (await commitsIn(clone)).filter(({ sha }) => !seen.has(sha))
-      for (const commit of commits) {
-        seen.add(commit.sha)
-        data.minutes.push(minuteOfWeek(commit.date))
-      }
-      if (commits.length > 0)
-        data[mine ? "own" : "org"].push({ name: repo.name, commits: commits.map(({ date }) => new Date(date).toISOString()).sort() })
-      if (!mine) {
-        const lines = await linesIn(clone, commits.length > 0)
-        if (lines.total > 0) data.units.push({ name: repo.name, ...lines })
-      }
+      // The files are only needed to count lines, the history is enough for the rest.
+      await run("git", ["clone", "--quiet", "--single-branch", ...(code ? [] : ["--bare", "--filter=blob:none"]), repo.url, clone])
+      const commits = await commitsIn(clone)
+      const lines = code ? await linesIn(clone, commits.length > 0) : { mine: 0, total: 0 }
       await rm(clone, { recursive: true, force: true })
+      return { name: repo.name, mine, commits, lines }
     })
+    for (const { name, mine, commits, lines } of counted) {
+      const fresh = commits.filter(({ sha }) => !seen.has(sha))
+      for (const { sha, date } of fresh) {
+        seen.add(sha)
+        data.minutes.push(minuteOfWeek(date))
+      }
+      if (fresh.length > 0) data[mine ? "own" : "org"].push({ name, commits: fresh.map(({ date }) => new Date(date).toISOString()).sort() })
+      if (lines.total > 0) data.units.push({ name, ...lines })
+    }
   } finally {
     await rm(folder, { recursive: true, force: true })
   }
-  // The clones finish in any order, the files should not change because of it.
+  // The API lists them in any order, the files should not change because of it.
   for (const projects of [data.own, data.org]) projects.sort((a, b) => a.commits[0].localeCompare(b.commits[0]) || a.name.localeCompare(b.name))
   data.minutes.sort((a, b) => a - b)
   data.units.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name))
