@@ -13,7 +13,7 @@ I study Computer Engineering at Politecnico di Milano and I come at software fro
 <a href="https://homelab.vigab.cc"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/port-homelab-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/port-homelab-dark.svg"><img src="./homelab/out/port-homelab-light.svg" align="top" alt="Homelab"></picture></a>
 </p>
 
-<br>
+<br><br>
 
 <p>
 <a href="https://github.com/viganogabriele?tab=repositories"><picture><source media="(max-width: 640px)" srcset="./homelab/out/drives-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drives-dark.svg"><img src="./homelab/out/drives-light.svg" width="100%" align="top" alt="Pick a drive. The projects I would open first, and they do open. A blue light means I worked on it in the last 7 days."></picture></a>
@@ -23,7 +23,7 @@ I study Computer Engineering at Politecnico di Milano and I come at software fro
 <a href="https://github.com/viganogabriele/FindHackEU"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-FindHackEU-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-FindHackEU-dark.svg"><img src="./homelab/out/drive-FindHackEU-light.svg" align="top" alt="FindHackEU. Hackathons across Europe, gathered in one place. 264 commits."></picture></a>
 </p>
 
-<br>
+<br><br>
 
 <p>
 <a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./homelab/out/rack-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/rack-dark.svg"><img src="./homelab/out/rack-light.svg" width="100%" align="top" alt="My name is on 7% of PoliNetwork’s code. Git blame puts it on 38,266 of the 530,982 lines in its active public repositories. These are the ones I worked on most. Each light is 1,000 lines, blue if they are mine, and each unit opens its repository."></picture></a>
@@ -35,13 +35,13 @@ I study Computer Engineering at Politecnico di Milano and I come at software fro
 <a href="https://github.com/PoliNetworkOrg/auth"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-6-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-6-dark.svg"><img src="./homelab/out/unit-6-light.svg" width="100%" align="top" alt="auth, 38,168 lines, 7% under my name"></picture></a>
 </p>
 
-<br>
+<br><br>
 
 <p>
 <a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/power-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/power-dark.svg"><img src="./homelab/out/power-light.svg" width="100%" align="top" alt="31% of my commits run on cheap power: 530 of 1,704 happen between 23 and 7 or on a Sunday, Milan time."></picture></a>
 </p>
 
-<br>
+<br><br>
 
 <p>
 <a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg"><img src="./homelab/out/latency-light.svg" width="100%" align="top" alt="Half of my pull requests are merged within 31 minutes. 25% within 6 minutes, 50% within 31 minutes, 75% within 6 hours, 90% within 3 days. 411 merged out of 453 opened."></picture></a>
