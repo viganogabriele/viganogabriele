@@ -46,9 +46,9 @@ export function drawDisk(data: Data, { width, phone }: Format, theme: Theme): st
   const about = paragraph(0, phone ? 52 : 134, phone ? width : 292, sentence(tracks, everything.length), { size: 14, color: "muted" }, 20)
 
   // Three quarters of a turn, from noon round to nine. The free quarter is where the names go.
-  const outer = phone ? 163 : 298, hub = phone ? 38 : 58
+  const outer = phone ? 149 : 298, hub = phone ? 38 : 58
   const pitch = Math.min(phone ? 13 : 18, (outer - hub) / tracks.length), inner = outer - pitch * tracks.length
-  const cx = width - outer - (phone ? 5 : 34), cy = phone ? about.bottom + 34 + outer : 24 + outer
+  const cx = width - outer - (phone ? 25 : 34), cy = phone ? about.bottom + 34 + outer : 24 + outer
   const angle = (ago: number) => ((1 - ago / DISK_DAYS) * 1.5 - 0.5) * Math.PI
   const at = (radius: number, turn: number) => `${n(cx + radius * Math.cos(turn))} ${n(cy + radius * Math.sin(turn))}`
   const arc = (radius: number, from: number, to: number) => `M${at(radius, from)}A${n(radius)} ${n(radius)} 0 ${to - from > Math.PI ? 1 : 0} 1 ${at(radius, to)}`
@@ -75,9 +75,11 @@ export function drawDisk(data: Data, { width, phone }: Format, theme: Theme): st
     const now = new Date(calendar.format(new Date(data.at)))
     const first = Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - back, 1), ago = now.getTime() / DAY - first / DAY
     if (ago < 4 || ago > DISK_DAYS - 4) return ""
-    const turn = angle(ago), label = outer + 18
+    const turn = angle(ago), label = outer + (phone ? 13 : 18), size = phone ? 10 : 11.5
+    // No name where it would run into the arrow at the start or into today at the end.
+    const crowded = (turn - start) * label < (phone ? 29 : 32) || (today - turn) * label < (phone ? 17 : 34)
     return line(`M${at(inner, turn)}L${at(outer + 5, turn)}`, "faint", 1, `stroke-dasharray="1 3"`)
-      + (phone ? "" : `<text x="${n(cx + label * Math.cos(turn))}" y="${n(cy + label * Math.sin(turn) + 4)}" font-size="11.5" fill="var(--muted)" text-anchor="middle">${new Intl.DateTimeFormat("en", { month: "short", timeZone: "UTC" }).format(first)}</text>`)
+      + (crowded ? "" : `<text x="${n(cx + label * Math.cos(turn))}" y="${n(cy + label * Math.sin(turn) + 4)}" font-size="${size}" fill="var(--muted)" text-anchor="middle">${new Intl.DateTimeFormat("en", { month: "short", timeZone: "UTC" }).format(first)}</text>`)
   }).join("")
 
   // The light that slides over a spinning platter.
@@ -96,7 +98,7 @@ export function drawDisk(data: Data, { width, phone }: Format, theme: Theme): st
     + line(`M${n(cx)} ${n(cy - outer - 11)}h15m-4 -3.5l4 3.5l-4 3.5`, "muted", 1.2)
 
   // How to read a ring, on a piece of one.
-  const top = phone ? cy + outer + 26 : cy + outer - 104
+  const top = phone ? cy + outer + 36 : cy + outer - 104
   const sample = (y: number, marks: string) => line(`M0 ${n(y)}h40`, "faint", 1) + line(`M6 ${n(y)}h28`, "track", 12) + marks
   const mark = (x: number, y: number, more: string) => line(`M${x} ${n(y - 6)}v12`, "mark", 3.2, more)
   const legend = [
