@@ -44,5 +44,5 @@ I study Computer Engineering at Politecnico di Milano and I come at software fro
 <br>
 
 <p>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg"><img src="./homelab/out/latency-light.svg" width="100%" align="top" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 452 opened."></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg"><img src="./homelab/out/latency-light.svg" width="100%" align="top" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 453 opened."></picture></a>
 </p>
