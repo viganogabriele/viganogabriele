@@ -3,10 +3,10 @@ import { join } from "node:path"
 
 const fonts = join(import.meta.dirname, "..", "fonts")
 const widths: Record<string, Record<string, number>> = JSON.parse(readFileSync(join(fonts, "widths.json"), "utf8"))
-const fontFace = [500, 700].map((weight) => {
+const faces = new Map([500, 700].map((weight) => {
   const file = readFileSync(join(fonts, `bricolage-${weight}.woff2`)).toString("base64")
-  return `@font-face{font-family:B;font-display:swap;font-weight:${weight};src:url(data:font/woff2;base64,${file}) format("woff2")}`
-}).join("")
+  return [weight, `@font-face{font-family:B;font-display:swap;font-weight:${weight};src:url(data:font/woff2;base64,${file}) format("woff2")}`]
+}))
 
 /** One accent, and greys around it. */
 const LIGHT = {
@@ -38,9 +38,11 @@ export const fill = (color: Color) => `fill="var(--${color})"`
 
 export function document(options: { width: number; height: number; theme: Theme; title: string; css?: string; body: string }): string {
   const { width, height, theme, title, css = "", body } = options
+  // Small pictures often need one weight, and each one weighs 16 kB.
+  const fonts = (body.includes(`class="b"`) ? faces.get(700) : "") + (/<text (?![^>]*class="b")/.test(body) ? faces.get(500)! : "")
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${n(width)}" height="${n(height)}" viewBox="0 0 ${n(width)} ${n(height)}" role="img">
 <title>${escape(title)}</title>
-<style>${fontFace}${themeCss(theme)}text{font-family:B,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;text-rendering:geometricPrecision}.b{font-weight:700}${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>${fonts}${themeCss(theme)}text{font-family:B,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;text-rendering:geometricPrecision}.b{font-weight:700}${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 ${body}
 </svg>
 `
@@ -82,6 +84,13 @@ export function intro(x: number, top: number, width: number, heading: string, se
   const head = paragraph(x, top, width, heading, { size: 26, bold: true }, 29)
   const body = paragraph(x, head.bottom + 9, width, sentence, { size: 14, color: "muted" }, 20)
   return { svg: head.svg + body.svg, bottom: body.bottom }
+}
+
+/** The same, across the page: for the sections made of many pictures. */
+export function header(heading: string, sentence: string, { width, phone }: Format, theme: Theme): string {
+  const head = paragraph(0, 4, phone ? width : 270, heading, { size: 26, bold: true }, 29)
+  const body = paragraph(phone ? 0 : 290, phone ? head.bottom + 9 : 7, phone ? width : width - 290, sentence, { size: 14, color: "muted" }, 20)
+  return document({ width, height: Math.max(head.bottom, body.bottom) + 10, theme, title: heading, body: head.svg + body.svg })
 }
 
 export const rect = (x: number, y: number, width: number, height: number, color: Color, radius = 0, more = "") =>

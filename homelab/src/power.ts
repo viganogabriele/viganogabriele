@@ -23,7 +23,7 @@ function curve(minutes: number[]): number[] {
 
 /** One line a day, from 7 in the morning to 7 the next, so a night stays with the day it belongs to. */
 export function drawPower(data: Data, { width, phone }: Format, theme: Theme): string {
-  const sentence = `Italian homes usually pay less for electricity from 23 to 7 and all of Sunday. A homelab never sleeps, so it notices. `
+  const sentence = `Italian homes usually pay less for electricity from 23 to 7 and all of Sunday, the blue part. `
     + `Each line is a day in Milan, from 7 in the morning to 7 the next, and it rises with my commits.`
   const block = intro(0, 4, phone ? width : 246, heading(data), sentence)
   const left = phone ? 0 : 290, labels = 38, x0 = left + labels, wide = width - x0

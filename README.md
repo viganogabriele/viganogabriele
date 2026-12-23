@@ -1,43 +1,60 @@
 <!-- Written by homelab/main.ts. Edit homelab/src/readme.ts instead, changes made here are lost. -->
 
-<p><a href="https://github.com/viganogabriele?tab=repositories"><picture>
-  <source media="(max-width: 640px)" srcset="./homelab/out/disk-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/disk-dark.svg">
-  <img src="./homelab/out/disk-light.svg" width="100%" alt="/dev/viganò, a disk with a year of my work: 1,591 public commits, one track per project, one mark per day. Oldest first: vigab.cc (107), learning-html (73), vpn-bot (8), vigab-links (25), learning-js (49), learning-web (9), PoliNetwork (103), viganogabriele.com (243), StudyQuest (22), Quadra (305), poliplanner (10), agent-usage-plus (132), fast-note-todo (9), battery-dash (23), FindHackEU (264), fhci-project (9), TicketBuddy (21), brain-app (141), Tesseract (33), homelab (5). Worked on in the last 7 days: vigab.cc, PoliNetwork, Quadra, agent-usage-plus, brain-app, homelab. Languages: TypeScript 48%, CSS 16%, JavaScript 15%, HTML 8%, QML 4%, Other 10%.">
-</picture></a></p>
+<p>
+<a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/disk-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/disk-dark.svg"><img src="./homelab/out/disk-light.svg" width="100%" align="top" alt="Gabriele Viganò. A disk with my last year of work, a ring per project and a mark per day with commits. Oldest first: vigab.cc (107), learning-html (73), vigab-links (25), learning-js (49), PoliNetwork (103), viganogabriele.com (243), StudyQuest (22), Quadra (305), agent-usage-plus (132), battery-dash (23), FindHackEU (264), TicketBuddy (21), brain-app (141), Tesseract (33). Worked on in the last 7 days: vigab.cc, PoliNetwork, Quadra, agent-usage-plus, brain-app."></picture></a>
+</p>
+
+I study Computer Engineering at Politecnico di Milano and I come at software from the product side. I write the specs, coding agents open most of the pull requests, and I click through the result until it holds up. I run [PoliNetwork](https://github.com/PoliNetworkOrg), 500+ group chats for Politecnico students, and a [homelab](https://homelab.vigab.cc) that six people would miss within the hour.
+
+<p>
+<a href="https://www.viganogabriele.com/"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/port-website-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/port-website-dark.svg"><img src="./homelab/out/port-website-light.svg" align="top" alt="Website"></picture></a>
+<a href="https://www.linkedin.com/in/viganogabriele"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/port-linkedin-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/port-linkedin-dark.svg"><img src="./homelab/out/port-linkedin-light.svg" align="top" alt="LinkedIn"></picture></a>
+<a href="mailto:info@viganogabriele.com"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/port-email-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/port-email-dark.svg"><img src="./homelab/out/port-email-light.svg" align="top" alt="Email"></picture></a>
+<a href="https://homelab.vigab.cc"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/port-homelab-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/port-homelab-dark.svg"><img src="./homelab/out/port-homelab-light.svg" align="top" alt="Homelab"></picture></a>
+</p>
 
 <br>
 
-I'm Gabriele, I study Computer Engineering at Politecnico di Milano and I come at software from the product side. I write the specs, coding agents open most of the pull requests, and I click through what comes out until it holds up. I help run [PoliNetwork](https://github.com/PoliNetworkOrg), a network of 500+ group chats for Politecnico students, and I keep a [homelab](https://homelab.vigab.cc) alive for six people who would notice within the hour if it stopped.
-
-Three hackathons so far: [Tesseract](https://github.com/viganogabriele/fastweb-ai-hack) (FastwebAI 2026, 2nd place), [TicketBuddy](https://github.com/viganogabriele/ai-service-desk-agent) (Swiss AI Weeks 2026) and [StudyQuest](https://github.com/viganogabriele/gdg2026) (GDG AI Hack 2026, built in 24 hours).
-
-[Website](https://www.viganogabriele.com/) · [LinkedIn](https://www.linkedin.com/in/viganogabriele) · [Email](mailto:info@viganogabriele.com)
-
-<br>
-
-<p><a href="https://github.com/PoliNetworkOrg"><picture>
-  <source media="(max-width: 640px)" srcset="./homelab/out/rack-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/rack-dark.svg">
-  <img src="./homelab/out/rack-light.svg" width="100%" alt="My name is on 7% of PoliNetwork’s code: 38,266 of 530,982 lines in its active public repositories. aule 60%, polinet.cc 24%, web 18%, admin 13%, auth 7%, backend 3%, telegram &lt;1%.">
-</picture></a></p>
+<p>
+<a href="https://github.com/viganogabriele?tab=repositories"><picture><source media="(max-width: 640px)" srcset="./homelab/out/drives-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drives-dark.svg"><img src="./homelab/out/drives-light.svg" width="100%" align="top" alt="Pick a drive. The projects I would open first, and they do open. A blue light means I worked on it in the last 7 days. The ones with an event on the label were built at hackathons."></picture></a>
+<a href="https://github.com/viganogabriele/personal-finance-manager"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-personal-finance-manager-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-personal-finance-manager-dark.svg"><img src="./homelab/out/drive-personal-finance-manager-light.svg" align="top" alt="Quadra. Personal finance for iPhone and the web, with no subscription. 305 commits, worked on this week."></picture></a>
+<a href="https://github.com/viganogabriele/brain-app"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-brain-app-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-brain-app-dark.svg"><img src="./homelab/out/drive-brain-app-light.svg" align="top" alt="brain-app. My second brain in a browser, on top of Markdown files. 141 commits, worked on this week."></picture></a>
+<a href="https://github.com/viganogabriele/vigab.cc"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-vigab.cc-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-vigab.cc-dark.svg"><img src="./homelab/out/drive-vigab.cc-light.svg" align="top" alt="vigab.cc. URL shortener and link-in-bio in one, self-hosted. 107 commits, worked on this week."></picture></a>
+<a href="https://github.com/viganogabriele/agent-usage-plus"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-agent-usage-plus-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-agent-usage-plus-dark.svg"><img src="./homelab/out/drive-agent-usage-plus-light.svg" align="top" alt="agent-usage-plus. Omarchy widget for what coding agents use and cost. 132 commits, worked on this week."></picture></a>
+<a href="https://github.com/viganogabriele/FindHackEU"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-FindHackEU-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-FindHackEU-dark.svg"><img src="./homelab/out/drive-FindHackEU-light.svg" align="top" alt="FindHackEU. Hackathons across Europe, gathered in one place. 264 commits."></picture></a>
+<a href="https://github.com/viganogabriele/fastweb-ai-hack"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-fastweb-ai-hack-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-fastweb-ai-hack-dark.svg"><img src="./homelab/out/drive-fastweb-ai-hack-light.svg" align="top" alt="Tesseract. Turns store emails and voice notes into stock decisions. FastwebAI 2026, 2nd place."></picture></a>
+<a href="https://github.com/viganogabriele/ai-service-desk-agent"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-ai-service-desk-agent-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-ai-service-desk-agent-dark.svg"><img src="./homelab/out/drive-ai-service-desk-agent-light.svg" align="top" alt="TicketBuddy. Jira triage where the model reads, code decides and a person approves. Swiss AI Weeks 2026."></picture></a>
+<a href="https://github.com/viganogabriele/gdg2026"><picture><source media="(max-width: 1279px)" srcset="./homelab/out/drive-gdg2026-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/drive-gdg2026-dark.svg"><img src="./homelab/out/drive-gdg2026-light.svg" align="top" alt="StudyQuest. Study planner with spaced repetition, built in 24 hours. GDG AI Hack 2026."></picture></a>
+</p>
 
 <br>
 
-<p><a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture>
-  <source media="(max-width: 640px)" srcset="./homelab/out/power-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/power-dark.svg">
-  <img src="./homelab/out/power-light.svg" width="100%" alt="31% of my commits run on cheap power: 525 of 1,680 happen between 23 and 7 or on a Sunday, Milan time.">
-</picture></a></p>
+<p>
+<a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./homelab/out/rack-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/rack-dark.svg"><img src="./homelab/out/rack-light.svg" width="100%" align="top" alt="My name is on 7% of PoliNetwork’s code. Each light is 1,000 lines. Of the 530,982 in PoliNetwork’s active public repositories, git blame puts my name on 38,266: the blue ones. Click a unit to open its repository."></picture></a>
+<a href="https://github.com/PoliNetworkOrg/admin"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-1-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-1-dark.svg"><img src="./homelab/out/unit-1-light.svg" width="100%" align="top" alt="admin, 122,825 lines, 13% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/backend"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-2-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-2-dark.svg"><img src="./homelab/out/unit-2-light.svg" width="100%" align="top" alt="backend, 105,328 lines, 3% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/live-audience"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-3-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-3-dark.svg"><img src="./homelab/out/unit-3-light.svg" width="100%" align="top" alt="live-audience, 66,693 lines"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/auth"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-4-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-4-dark.svg"><img src="./homelab/out/unit-4-light.svg" width="100%" align="top" alt="auth, 38,168 lines, 7% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/polinetwork.github.io"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-5-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-5-dark.svg"><img src="./homelab/out/unit-5-light.svg" width="100%" align="top" alt="polinetwork.github.io, 30,879 lines"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/vault"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-6-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-6-dark.svg"><img src="./homelab/out/unit-6-light.svg" width="100%" align="top" alt="vault, 26,863 lines"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/web"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-7-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-7-dark.svg"><img src="./homelab/out/unit-7-light.svg" width="100%" align="top" alt="web, 24,872 lines, 18% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/esign"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-8-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-8-dark.svg"><img src="./homelab/out/unit-8-light.svg" width="100%" align="top" alt="esign, 18,963 lines"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/telegram"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-9-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-9-dark.svg"><img src="./homelab/out/unit-9-light.svg" width="100%" align="top" alt="telegram, 18,332 lines, &lt;1% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/PoliFemo"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-10-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-10-dark.svg"><img src="./homelab/out/unit-10-light.svg" width="100%" align="top" alt="PoliFemo, 18,219 lines"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/aule"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-11-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-11-dark.svg"><img src="./homelab/out/unit-11-light.svg" width="100%" align="top" alt="aule, 14,615 lines, 60% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/polinet.cc"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-12-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-12-dark.svg"><img src="./homelab/out/unit-12-light.svg" width="100%" align="top" alt="polinet.cc, 11,789 lines, 24% under my name"></picture></a>
+<a href="https://github.com/PoliNetworkOrg/glass"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-13-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-13-dark.svg"><img src="./homelab/out/unit-13-light.svg" width="100%" align="top" alt="glass, 10,731 lines"></picture></a>
+<a href="https://github.com/orgs/PoliNetworkOrg/repositories"><picture><source media="(max-width: 640px)" srcset="./homelab/out/unit-14-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/unit-14-dark.svg"><img src="./homelab/out/unit-14-light.svg" width="100%" align="top" alt="15 more, 22,705 lines"></picture></a>
+</p>
 
 <br>
 
-<p><a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture>
-  <source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg">
-  <img src="./homelab/out/latency-light.svg" width="100%" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 448 opened.">
-</picture></a></p>
+<p>
+<a href="https://github.com/viganogabriele/viganogabriele/tree/main/homelab#readme"><picture><source media="(max-width: 640px)" srcset="./homelab/out/power-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/power-dark.svg"><img src="./homelab/out/power-light.svg" width="100%" align="top" alt="31% of my commits run on cheap power: 525 of 1,680 happen between 23 and 7 or on a Sunday, Milan time."></picture></a>
+</p>
 
 <br>
 
-<sub>Drawn from public git history. It checks for news every hour and redraws itself when there is some. Last write: 23 December 2026 at 09:54, Milan. <a href="./homelab#readme">How it works</a></sub>
+<p>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Aviganogabriele+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./homelab/out/latency-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./homelab/out/latency-dark.svg"><img src="./homelab/out/latency-light.svg" width="100%" align="top" alt="Half of my pull requests are merged within 32 minutes. 25% within 6 minutes, 50% within 32 minutes, 75% within 7 hours, 90% within 3 days. 406 merged out of 449 opened."></picture></a>
+</p>

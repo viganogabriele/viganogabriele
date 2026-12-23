@@ -15,8 +15,6 @@ export type Data = {
   org: Project[]
   /** Minutes from Monday 00:00 in Milan, one for every commit. */
   minutes: number[]
-  /** Commits that touched each language. */
-  languages: Record<string, number>
   units: Unit[]
   pulls: { opened: number; /** Minutes from opening to merging, ascending. */ merged: number[] }
 }
@@ -99,15 +97,13 @@ export async function survey(): Promise<Survey> {
   return { own, org, pulls, fingerprint }
 }
 
-type Commit = { sha: string; date: string; languages: Set<string> }
+type Commit = { sha: string; date: string }
 
 async function commitsIn(folder: string): Promise<Commit[]> {
-  const log = await git(folder, "log", "--no-merges", "--format=%x01%H%x09%aI%x09%an", "--name-only").catch(() => "") // Empty repository.
-  return log.split("\x01").slice(1).flatMap((entry) => {
-    const [head, ...files] = entry.split("\n")
-    const [sha, date, author] = head.split("\t")
-    if (!AUTHOR.test(author.normalize("NFC"))) return []
-    return [{ sha, date, languages: new Set(files.map(languageOf).filter((language) => language !== undefined)) }]
+  const log = await git(folder, "log", "--no-merges", "--format=%H%x09%aI%x09%an").catch(() => "") // Empty repository.
+  return log.split("\n").filter(Boolean).flatMap((entry) => {
+    const [sha, date, author] = entry.split("\t")
+    return AUTHOR.test(author.normalize("NFC")) ? [{ sha, date }] : []
   })
 }
 
@@ -140,7 +136,7 @@ function minuteOfWeek(date: string): number {
 }
 
 export async function collect({ own, org, pulls }: Survey): Promise<Data> {
-  const data: Data = { at: new Date().toISOString(), own: [], org: [], minutes: [], languages: {}, units: [], pulls }
+  const data: Data = { at: new Date().toISOString(), own: [], org: [], minutes: [], units: [], pulls }
   const folder = await mkdtemp(join(tmpdir(), "homelab-"))
   const seen = new Set<string>()
   try {
@@ -155,7 +151,6 @@ export async function collect({ own, org, pulls }: Survey): Promise<Data> {
       for (const commit of commits) {
         seen.add(commit.sha)
         data.minutes.push(minuteOfWeek(commit.date))
-        for (const language of commit.languages) data.languages[language] = (data.languages[language] ?? 0) + 1
       }
       if (commits.length > 0)
         data[mine ? "own" : "org"].push({ name: repo.name, commits: commits.map(({ date }) => new Date(date).toISOString()).sort() })
