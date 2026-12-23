@@ -40,7 +40,9 @@ export function document(options: { width: number; height: number; theme: Theme;
   const { width, height, theme, title, css = "", body } = options
   // Small pictures often need one weight, and each one weighs 16 kB.
   const fonts = (body.includes(`class="b"`) ? faces.get(700) : "") + (/<text (?![^>]*class="b")/.test(body) ? faces.get(500)! : "")
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${n(width)}" height="${n(height)}" viewBox="0 0 ${n(width)} ${n(height)}" role="img">
+  // Safari rounds the height of a picture to a whole pixel and shrinks the drawing to fit, so units of different heights
+  // would not line up. Without an aspect ratio to keep it fills the width, and the stretch is less than a pixel.
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${n(width)}" height="${n(height)}" viewBox="0 0 ${n(width)} ${n(height)}" preserveAspectRatio="none" role="img">
 <title>${escape(title)}</title>
 <style>${fonts}${themeCss(theme)}text{font-family:B,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;text-rendering:geometricPrecision}.b{font-weight:700}${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 ${body}
