@@ -26,7 +26,7 @@ export const NAMES: Record<string, string> = {
 /** The drives on the page, in this order. */
 export const DRIVES: { repo: string; about: string }[] = [
   { repo: "brain-app", about: "My second brain in a browser, on top of Markdown files." },
-  { repo: "personal-finance-manager", about: "Personal finance for iPhone and the web, with no subscription." },
+  { repo: "personal-finance-manager", about: "Personal finance for iOS, Android and the web, with no subscription." },
   { repo: "vigab.cc", about: "URL shortener and link-in-bio in one, self-hosted." },
   { repo: "FindHackEU", about: "Hackathons across Europe, gathered in one place." },
 ]
