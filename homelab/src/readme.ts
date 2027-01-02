@@ -27,7 +27,9 @@ export function writeReadme(data: Data): string {
 
 ${section(picture("disk", describeDisk(data), HOW))}
 
-I study Computer Engineering at Politecnico di Milano and I come at software from the product side. I write the specs, coding agents open most of the pull requests, and I click through the result until it holds up. I work on product and operations at [PoliNetwork](https://github.com/${ORG}), 500+ group chats for Politecnico students, and I run a [homelab](https://homelab.vigab.cc) that six people would miss within the hour.
+**Product & Operations [@${ORG}](https://github.com/${ORG}) | Computer Engineering Student @Politecnico di Milano**
+
+I come at software from the product side. I write the specs, coding agents open most of the pull requests, and I click through the result until it holds up. I also run a [homelab](https://homelab.vigab.cc) that six people would miss within the hour.
 
 ${section(...PORTS.map(({ file, label, href }) => picture(`port-${file}`, label, href, true)))}
 
